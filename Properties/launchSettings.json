@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "🔴 Advanced C# Session 03": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
